@@ -67,19 +67,6 @@ batimentos_governanca/
 - Login igual
 
 ---
-
-## 🚀 Como Executar
-
-Na raiz do projeto:
-
-```bash
-python scripts/main.py
-
-
-para instalar Instalar dependências:
-
-pip install pandas openpyxl
-
 🛠 Tecnologias
 
 Python
@@ -111,3 +98,18 @@ Padronização de governança
 Evidência auditável
 
 Processo escalável
+
+## 🚀 Como Executar
+
+Na raiz do projeto:
+
+```bash
+python scripts/main.py
+
+
+para instalar Instalar dependências:
+
+pip install pandas openpyxl.
+
+
+
